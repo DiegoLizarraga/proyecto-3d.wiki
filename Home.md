@@ -75,7 +75,7 @@ TURN_SPEED = 3      # Velocidad de rotación
 </code></pre>
 <hr>
 <h2>🚀 Desarrollo</h2>
-<h3><strong>Versión Actual (1.0)</strong></h3>
+<h3><strong>Versión Actual (0.1)</strong></h3>
 <ul>
 <li>[x] Motor 3D básico con raycasting</li>
 <li>[x] Sistema de movimiento completo</li>
@@ -84,7 +84,10 @@ TURN_SPEED = 3      # Velocidad de rotación
 <li>[x] Interfaz de usuario</li>
 <li>[x] Minimapa en tiempo real</li>
 <li>[x] Detección de colisiones</li>
+<img width="993" height="749" alt="Captura de pantalla 2025-09-01 125131" src="https://github.com/user-attachments/assets/3c582330-03db-4ac9-91e9-4f1cc20ca2ae" />
 </ul>
+
+
 <hr>
 <h2>🤝 Contribución</h2>
 <p>¡Las contribuciones son bienvenidas!</p>
