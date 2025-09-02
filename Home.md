@@ -86,7 +86,21 @@ TURN_SPEED = 3      # Velocidad de rotación
 <li>[x] Detección de colisiones</li>
 <img width="993" height="749" alt="Captura de pantalla 2025-09-01 125131" src="https://github.com/user-attachments/assets/3c582330-03db-4ac9-91e9-4f1cc20ca2ae" />
 </ul>
+### **Versión 0.2 - Simulador de Graffiti**
 
+- [x] **Transformación completa** - De explorador 3D a simulador de graffiti urbano
+- [x] **Mapa de barrio** - Diseño realista con casitas y calles para explorar
+- [x] **Sistema de graffiti** - Rayar paredes con tecla Z y 8 colores de spray
+- [x] **Estética urbana** - Paleta blanca/gris que resalta los graffitis coloridos
+- [x] **Interfaz rediseñada** - UI reorganizada en las cuatro esquinas de la pantalla
+- [x] **Patrones aleatorios** - Cada graffiti es único (puntos, líneas, salpicaduras)
+- [x] **Sistema persistente** - Los graffitis permanecen en el mundo
+- [x] **Preview de colores** - Visualización en tiempo real del spray seleccionado
+- [x] **Contador de arte** - Seguimiento del progreso creativo del jugador
+<img width="997" height="749" alt="Captura de pantalla 2025-09-01 221936" src="https://github.com/user-attachments/assets/34c274f5-da0d-4fd7-831c-b715fb6a5e79" />
+
+
+*Vista del simulador mostrando el barrio con graffitis coloridos en las paredes*
 
 <hr>
 <h2>🤝 Contribución</h2>
