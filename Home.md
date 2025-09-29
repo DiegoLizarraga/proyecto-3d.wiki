@@ -75,32 +75,51 @@ TURN_SPEED = 3      # Velocidad de rotación
 </code></pre>
 <hr>
 <h2>🚀 Desarrollo</h2>
-<h3><strong>Versión Actual (0.1)</strong></h3>
+
+<h3><strong>Versión 0.1 – Motor 3D básico</strong></h3>
 <ul>
-<li>[x] Motor 3D básico con raycasting</li>
-<li>[x] Sistema de movimiento completo</li>
-<li>[x] Mapa expansivo 20x20</li>
-<li>[x] Sistema de stamina</li>
-<li>[x] Interfaz de usuario</li>
-<li>[x] Minimapa en tiempo real</li>
-<li>[x] Detección de colisiones</li>
-<img width="993" height="749" alt="Captura de pantalla 2025-09-01 125131" src="https://github.com/user-attachments/assets/3c582330-03db-4ac9-91e9-4f1cc20ca2ae" />
+  <li>[x] Motor 3D básico con raycasting</li>
+  <li>[x] Sistema de movimiento completo</li>
+  <li>[x] Mapa expansivo 20x20</li>
+  <li>[x] Sistema de stamina</li>
+  <li>[x] Interfaz de usuario</li>
+  <li>[x] Minimapa en tiempo real</li>
+  <li>[x] Detección de colisiones</li>
 </ul>
-### **Versión 0.2 - Simulador de Graffiti**
+<p>
+  <img width="993" height="749" alt="Captura de pantalla versión 0.1" src="https://github.com/user-attachments/assets/3c582330-03db-4ac9-91e9-4f1cc20ca2ae" />
+</p>
 
-- [x] **Transformación completa** - De explorador 3D a simulador de graffiti urbano
-- [x] **Mapa de barrio** - Diseño realista con casitas y calles para explorar
-- [x] **Sistema de graffiti** - Rayar paredes con tecla Z y 8 colores de spray
-- [x] **Estética urbana** - Paleta blanca/gris que resalta los graffitis coloridos
-- [x] **Interfaz rediseñada** - UI reorganizada en las cuatro esquinas de la pantalla
-- [x] **Patrones aleatorios** - Cada graffiti es único (puntos, líneas, salpicaduras)
-- [x] **Sistema persistente** - Los graffitis permanecen en el mundo
-- [x] **Preview de colores** - Visualización en tiempo real del spray seleccionado
-- [x] **Contador de arte** - Seguimiento del progreso creativo del jugador
-<img width="997" height="749" alt="Captura de pantalla 2025-09-01 221936" src="https://github.com/user-attachments/assets/34c274f5-da0d-4fd7-831c-b715fb6a5e79" />
+<hr>
 
+<h3><strong>Versión 0.2 – Simulador de Graffiti</strong></h3>
+<ul>
+  <li>[x] <strong>Transformación completa</strong> – De explorador 3D a simulador de graffiti urbano</li>
+  <li>[x] <strong>Mapa de barrio</strong> – Diseño realista con casitas y calles para explorar</li>
+  <li>[x] <strong>Sistema de graffiti</strong> – Rayar paredes con tecla Z y 8 colores de spray</li>
+  <li>[x] <strong>Estética urbana</strong> – Paleta blanca/gris que resalta los graffitis coloridos</li>
+  <li>[x] <strong>Interfaz rediseñada</strong> – UI reorganizada en las cuatro esquinas de la pantalla</li>
+  <li>[x] <strong>Patrones aleatorios</strong> – Cada graffiti es único (puntos, líneas, salpicaduras)</li>
+  <li>[x] <strong>Sistema persistente</strong> – Los graffitis permanecen en el mundo</li>
+  <li>[x] <strong>Preview de colores</strong> – Visualización en tiempo real del spray seleccionado</li>
+  <li>[x] <strong>Contador de arte</strong> – Seguimiento del progreso creativo del jugador</li>
+</ul>
+<p>
+  <img width="997" height="749" alt="Captura de pantalla versión 0.2" src="https://github.com/user-attachments/assets/34c274f5-da0d-4fd7-831c-b715fb6a5e79" />
+  <em>Vista del simulador mostrando el barrio con graffitis coloridos en las paredes</em>
+</p>
 
-*Vista del simulador mostrando el barrio con graffitis coloridos en las paredes*
+<hr>
+
+<h3><strong>Versión 0.3 – Graffiti con formas</strong></h3>
+<ul>
+  <li>[x] <strong>Color actual con preview</strong></li>
+  <li>[x] <strong>Modo de dibujo actual</strong></li>
+  <li>[x] <strong>Tamaño del spray</strong></li>
+  <li>[x] <strong>Paleta de colores visual</strong></li>
+  <li>[x] <strong>Indicador "SPRAYING!"</strong> cuando estás dibujando</li>
+</ul>
+<img width="997" height="754" alt="Captura de pantalla 2025-09-29 081816" src="https://github.com/user-attachments/assets/e2d0f583-ba7e-4644-b5f0-d33047b2f0a2" />
 
 <hr>
 <h2>🤝 Contribución</h2>
