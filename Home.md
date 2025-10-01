@@ -121,6 +121,16 @@ TURN_SPEED = 3      # Velocidad de rotación
 </ul>
 <img width="997" height="754" alt="Captura de pantalla 2025-09-29 081816" src="https://github.com/user-attachments/assets/e2d0f583-ba7e-4644-b5f0-d33047b2f0a2" />
 
+<h3><strong>Versión 0.4 – Dibujo avanzado y gráficos mejorados</strong></h3> 
+<ul> 
+<li>[x] <strong>Nuevo sistema de dibujo</strong> – Se reemplazó el sistema anterior por uno más fluido y preciso, con soporte para trazos continuos y formas personalizadas</li> 
+<li>[x] <strong>Mejoras gráficas</strong> – Se optimizó el renderizado de graffitis, con bordes más definidos y efectos de iluminación en tiempo real</li> 
+<li>[x] <strong>Selector de formas</strong> – Ahora puedes elegir entre círculos, cuadrados, líneas y patrones personalizados para tus graffitis</li> <li>[x] <strong>Animaciones de spray</strong> – El spray ahora tiene una animación visual que simula el movimiento real del aerosol</li> <li>[x] <strong>Sombras dinámicas</strong> – Los graffitis proyectan sombras según la luz del entorno, aumentando la inmersión</li> 
+<li>[x] <strong>Modo de edición</strong> – Permite modificar graffitis existentes, cambiar colores o formas sin borrar completamente</li> </ul>
+<img width="977" height="739" alt="Captura de pantalla 2025-10-01 165113" src="https://github.com/user-attachments/assets/b9a28ce4-18b5-4746-beb2-6bd0f9d4200b" />
+
+
+
 <hr>
 <h2>🤝 Contribución</h2>
 <p>¡Las contribuciones son bienvenidas!</p>
