@@ -42,8 +42,7 @@ W / ↑ | Avanzar
 S / ↓ | Retroceder
 A / ← | Girar izquierda
 D / → | Girar derecha
-Q | Moverse lateralmente izquierda
-E | Moverse lateralmente derecha
+Z | Modo paint (ponerse junto a una pared)
 SHIFT | Correr (consume stamina)
 ESC | Salir
 
@@ -129,7 +128,11 @@ TURN_SPEED = 3      # Velocidad de rotación
 <li>[x] <strong>Modo de edición</strong> – Permite modificar graffitis existentes, cambiar colores o formas sin borrar completamente</li> </ul>
 <img width="977" height="739" alt="Captura de pantalla 2025-10-01 165113" src="https://github.com/user-attachments/assets/b9a28ce4-18b5-4746-beb2-6bd0f9d4200b" />
 
-
+<h3><strong>Versión 0.5– Modo paint </strong></h3> 
+<li>[x] <strong>Mejoras modo paint</strong> – mejorado con depliege de ventada para la edicion</li> 
+<li>[x] <strong>Mejora del motor grafico</strong> – mapa y efectos de iluminación mejorados a la vista</li>
+ <li>[x] <strong>Mejora en la interfaz </strong> – Se cambiaron unas cosas sobre como ve el jugador</li>
+<img width="1000" height="751" alt="Captura de pantalla 2025-11-05 145246" src="https://github.com/user-attachments/assets/6d503ef5-1683-4789-bf07-3b1b44855bd6" />
 
 <hr>
 <h2>🤝 Contribución</h2>
